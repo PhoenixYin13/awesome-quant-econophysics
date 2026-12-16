@@ -286,6 +286,7 @@
 | 6.10 | SEC EDGAR | 美国上市公司财报（10-K / 10-Q / 8-K）、招股书全文 | https://www.sec.gov/edgar | 免费公开。FinLLM / 财报 NLP 的原始语料，FinanceBench 等评测的数据源。 |
 | 6.11 | Hugging Face 金融数据集 | 股票日线 / 分钟线、财报文本、金融 NLP 数据集（如 paperswithbacktest / mito0o852 等） | https://huggingface.co/datasets （搜索 stocks / finance / OHLCV） | 各数据集许可不同，使用前核对 README 与许可。注意：部分数据集无明确许可，不可直接商用。 |
 | 6.12 | NASDAQ TotalView-ITCH（原始订单流） | NASDAQ 原始订单消息（二进制），所有订单提交、取消与成交 | https://www.nasdaq.com/solutions/nordic-historical-data （历史数据产品页） | 商业订阅，不免费。LOBSTER 的上游数据源；除非需要原始消息，否则用 LOBSTER 即可。 |
+| 6.13 | AllRatesToday 央行官方汇率（Central Bank Exchange Rates） | 141 家央行的官方参考汇率（美联储 H.10、欧洲央行、英格兰银行、中国人民银行、印度储备银行、巴西央行 PTAX 等），均附央行自身的汇率日期；历史可追溯至 1999 年，部分央行更早（瑞士央行自 1914 年起） | https://allratestoday.com/central-bank-rates-api/ | 商业 API，需 key。免费版提供最新汇率（限非商业用途），历史数据与 CSV 下载需付费。适合需要官方定盘价的外汇面板研究，包括受管理和交易稀薄的货币。注意：这些是参考汇率，不是可成交报价。 |
 
 > 数据质量提醒：免费 OHLCV（Yahoo / Kaggle）常有复权错误、异常值与缺失值，做研究前先做清洗与交叉验证；因子研究优先用 French 图书馆与 WRDS，微观结构优先用 LOBSTER。
 
