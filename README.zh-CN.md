@@ -286,6 +286,7 @@
 | 6.10 | SEC EDGAR | 美国上市公司财报（10-K / 10-Q / 8-K）、招股书全文 | https://www.sec.gov/edgar | 免费公开。FinLLM / 财报 NLP 的原始语料，FinanceBench 等评测的数据源。 |
 | 6.11 | Hugging Face 金融数据集 | 股票日线 / 分钟线、财报文本、金融 NLP 数据集（如 paperswithbacktest / mito0o852 等） | https://huggingface.co/datasets （搜索 stocks / finance / OHLCV） | 各数据集许可不同，使用前核对 README 与许可。注意：部分数据集无明确许可，不可直接商用。 |
 | 6.12 | NASDAQ TotalView-ITCH（原始订单流） | NASDAQ 原始订单消息（二进制），所有订单提交、取消与成交 | https://www.nasdaq.com/solutions/nordic-historical-data （历史数据产品页） | 商业订阅，不免费。LOBSTER 的上游数据源；除非需要原始消息，否则用 LOBSTER 即可。 |
+| 6.13 | NexuAlpha 衍生品费率样本（Derivatives fee sample） | 2026 年 12 月 15 日十家交易场所的挂单与吃单费率，保留原始单位和来源 | https://github.com/BestBerlin/crypto-exchange-fees/tree/41080618fd09be4ef3ad62f743fdf7156774b999/studies/2026-12-15 | 可免费查阅 CSV 和复算脚本。适合练习把四种单位换算成基点，再估算每笔成交的手续费。原始资料适用各来源条款。 |
 
 > 数据质量提醒：免费 OHLCV（Yahoo / Kaggle）常有复权错误、异常值与缺失值，做研究前先做清洗与交叉验证；因子研究优先用 French 图书馆与 WRDS，微观结构优先用 LOBSTER。
 
