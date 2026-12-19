@@ -286,6 +286,7 @@
 | 6.10 | SEC EDGAR | 美国上市公司财报（10-K / 10-Q / 8-K）、招股书全文 | https://www.sec.gov/edgar | 免费公开。FinLLM / 财报 NLP 的原始语料，FinanceBench 等评测的数据源。 |
 | 6.11 | Hugging Face 金融数据集 | 股票日线 / 分钟线、财报文本、金融 NLP 数据集（如 paperswithbacktest / mito0o852 等） | https://huggingface.co/datasets （搜索 stocks / finance / OHLCV） | 各数据集许可不同，使用前核对 README 与许可。注意：部分数据集无明确许可，不可直接商用。 |
 | 6.12 | NASDAQ TotalView-ITCH（原始订单流） | NASDAQ 原始订单消息（二进制），所有订单提交、取消与成交 | https://www.nasdaq.com/solutions/nordic-historical-data （历史数据产品页） | 商业订阅，不免费。LOBSTER 的上游数据源；除非需要原始消息，否则用 LOBSTER 即可。 |
+| 6.13 | EdgeDepth 订单流回放库（EdgeDepth Replay Library） | 4 段币安合约市场的精选行情，每段 27 至 30 分钟。可对比同一价位的挂单深度变化与实际成交。 | [文件清单](https://replays.edgedepth.com/library/v1/manifest.json) · [格式说明](https://github.com/edgedepthhq/edgedepth-terminal/blob/master/docs/EDPACK.md) | 可免费用于个人研究与学习。仅含选定事件，不提供连续历史数据。[数据使用条款](https://edgedepth.com/legal/data-license) |
 
 > 数据质量提醒：免费 OHLCV（Yahoo / Kaggle）常有复权错误、异常值与缺失值，做研究前先做清洗与交叉验证；因子研究优先用 French 图书馆与 WRDS，微观结构优先用 LOBSTER。
 
