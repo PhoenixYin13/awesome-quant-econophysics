@@ -286,6 +286,7 @@
 | 6.10 | SEC EDGAR | 美国上市公司财报（10-K / 10-Q / 8-K）、招股书全文 | https://www.sec.gov/edgar | 免费公开。FinLLM / 财报 NLP 的原始语料，FinanceBench 等评测的数据源。 |
 | 6.11 | Hugging Face 金融数据集 | 股票日线 / 分钟线、财报文本、金融 NLP 数据集（如 paperswithbacktest / mito0o852 等） | https://huggingface.co/datasets （搜索 stocks / finance / OHLCV） | 各数据集许可不同，使用前核对 README 与许可。注意：部分数据集无明确许可，不可直接商用。 |
 | 6.12 | NASDAQ TotalView-ITCH（原始订单流） | NASDAQ 原始订单消息（二进制），所有订单提交、取消与成交 | https://www.nasdaq.com/solutions/nordic-historical-data （历史数据产品页） | 商业订阅，不免费。LOBSTER 的上游数据源；除非需要原始消息，否则用 LOBSTER 即可。 |
+| 6.13 | NeuPortal Forecast Ledger（NeuPortal 预测账本，Hugging Face） | AI 对 Polymarket 问题的概率预测，每条附预测时的市场价格、最终结果以及带时间戳文件的指引；2026 年 11 月 10 日快照 | https://huggingface.co/datasets/neuportal/neuportal-forecast-ledger | 免费，CC BY 4.0。适合做概率校准以及预测与市场价格的对比研究。多数为天气类问题，最早一批在结果揭晓后才加时间戳（有专门字段标注）。 |
 
 > 数据质量提醒：免费 OHLCV（Yahoo / Kaggle）常有复权错误、异常值与缺失值，做研究前先做清洗与交叉验证；因子研究优先用 French 图书馆与 WRDS，微观结构优先用 LOBSTER。
 
