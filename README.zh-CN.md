@@ -253,6 +253,7 @@
 | vnpy / VeighNa | Python | 国内最流行的开源量化交易框架，支持 A 股 / 期货 / 期权 | https://github.com/vnpy/vnpy |
 | QUANTAXIS | Python | A 股 / 期货 / 期权数据、回测、模拟交易、本地化方案 | 检索见 §4 相关榜单；仓库 https://github.com/yutiansut/QUANTAXIS |
 | Lean（QuantConnect） | C# / Python | 多资产回测引擎 | https://github.com/QuantConnect/Lean |
+| PhotonTest | Python / Rust | 在同一账户中回测多套策略，统一计算资金、交易成本和持仓限制。支持 Python 和 RealTest 风格脚本。 | https://github.com/photon-research/photontest |
 
 ### 5.3 数据与因子
 
@@ -264,6 +265,7 @@
 | pandas-datareader | Python | FRED、Stooq、Fama-French 等数据源的适配器 | https://github.com/pydata/pandas-datareader |
 | alphalens | Python | 因子研究：因子收益、IC、分组回测（配合 zipline） | https://github.com/quantopian/alphalens |
 | quantstats | Python | 回测报告：收益曲线、统计指标、图表一键生成 | https://github.com/ranaroussi/quantstats |
+| PhotonData | Python | 将股票、ETF 和期货的历史行情存为本地 Parquet 文件，并通过 DuckDB 查询。部分数据源需要账户或凭据。 | https://github.com/photon-research/photondata |
 
 > 提示：工具选型先看三点——最近一次提交时间、有没有文档、有没有测试。星数高不代表适合生产，backtrader 与 zipline 的例子就是明证。
 
