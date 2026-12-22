@@ -253,6 +253,7 @@ This is a curated list of ~237 resources for quantitative finance and econophysi
 | vnpy / VeighNa | Python | China's most popular open-source quant trading framework, supporting A-shares / futures / options | https://github.com/vnpy/vnpy |
 | QUANTAXIS | Python | A-share / futures / options data, backtesting, paper trading, and a localised solution | See the §4 leaderboards; repository: https://github.com/yutiansut/QUANTAXIS |
 | Lean (QuantConnect) | C# / Python | Multi-asset backtesting engine | https://github.com/QuantConnect/Lean |
+| PhotonTest | Python / Rust | Run several strategies in one account with shared cash, costs, and position limits. Supports Python and RealTest-style scripts. | https://github.com/photon-research/photontest |
 
 ### 5.3 Data & Factors
 
@@ -264,6 +265,7 @@ This is a curated list of ~237 resources for quantitative finance and econophysi
 | pandas-datareader | Python | Adapters for FRED, Stooq, Fama-French, and other data sources | https://github.com/pydata/pandas-datareader |
 | alphalens | Python | Factor research: factor returns, IC, grouped backtests (used with zipline) | https://github.com/quantopian/alphalens |
 | quantstats | Python | Backtest reports: return curves, statistics, and charts in one click | https://github.com/ranaroussi/quantstats |
+| PhotonData | Python | Collect historical stock, ETF, and futures bars in local Parquet files and query them with DuckDB. Some providers require credentials. | https://github.com/photon-research/photondata |
 
 > Tip: when choosing a tool, check three things first — the date of the latest commit, whether it has documentation, and whether it has tests. A high star count does not mean it is production-ready; backtrader and zipline are the proof.
 
