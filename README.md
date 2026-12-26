@@ -262,6 +262,7 @@ This is a curated list of ~237 resources for quantitative finance and econophysi
 | AKShare | Python | China market data (A-shares, futures, funds, macro) | See awesome-quant; repository: https://github.com/akfamily/akshare |
 | ccxt | Python / JS | Unified API for crypto exchanges | https://github.com/ccxt/ccxt |
 | pandas-datareader | Python | Adapters for FRED, Stooq, Fama-French, and other data sources | https://github.com/pydata/pandas-datareader |
+| quantset | Python / JS / R | Global equity OHLCV (67 countries; US daily from 1962), point-in-time SEC EDGAR XBRL statements, and 4,899 Form N-PORT ETF holdings (keyless sandbox + free credits; useful replacement after Stooq's Jan 2027 shutdown) | https://github.com/quantset/quantset-python ; docs: https://quantset.dev |
 | alphalens | Python | Factor research: factor returns, IC, grouped backtests (used with zipline) | https://github.com/quantopian/alphalens |
 | quantstats | Python | Backtest reports: return curves, statistics, and charts in one click | https://github.com/ranaroussi/quantstats |
 
