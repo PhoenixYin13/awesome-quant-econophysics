@@ -253,6 +253,7 @@
 | vnpy / VeighNa | Python | 国内最流行的开源量化交易框架，支持 A 股 / 期货 / 期权 | https://github.com/vnpy/vnpy |
 | QUANTAXIS | Python | A 股 / 期货 / 期权数据、回测、模拟交易、本地化方案 | 检索见 §4 相关榜单；仓库 https://github.com/yutiansut/QUANTAXIS |
 | Lean（QuantConnect） | C# / Python | 多资产回测引擎 | https://github.com/QuantConnect/Lean |
+| 股票幸存者偏差（Stock survivorship bias） | Python | 在三只股票的回测中改变筛选日期，观察用 12 月的在市名单筛选 7 月的组合时，TWTR 为什么会被剔除。 | https://github.com/HistoricalData-net/stock-survivorship-bias |
 
 ### 5.3 数据与因子
 

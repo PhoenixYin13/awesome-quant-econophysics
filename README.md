@@ -253,6 +253,7 @@ This is a curated list of ~237 resources for quantitative finance and econophysi
 | vnpy / VeighNa | Python | China's most popular open-source quant trading framework, supporting A-shares / futures / options | https://github.com/vnpy/vnpy |
 | QUANTAXIS | Python | A-share / futures / options data, backtesting, paper trading, and a localised solution | See the §4 leaderboards; repository: https://github.com/yutiansut/QUANTAXIS |
 | Lean (QuantConnect) | C# / Python | Multi-asset backtesting engine | https://github.com/QuantConnect/Lean |
+| Stock survivorship bias (股票幸存者偏差) | Python | Change the screening date in a three-stock backtest to see why a December screen drops TWTR from a July portfolio. | https://github.com/HistoricalData-net/stock-survivorship-bias |
 
 ### 5.3 Data & Factors
 
