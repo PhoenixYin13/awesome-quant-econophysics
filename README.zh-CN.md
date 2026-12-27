@@ -286,6 +286,7 @@
 | 6.10 | SEC EDGAR | 美国上市公司财报（10-K / 10-Q / 8-K）、招股书全文 | https://www.sec.gov/edgar | 免费公开。FinLLM / 财报 NLP 的原始语料，FinanceBench 等评测的数据源。 |
 | 6.11 | Hugging Face 金融数据集 | 股票日线 / 分钟线、财报文本、金融 NLP 数据集（如 paperswithbacktest / mito0o852 等） | https://huggingface.co/datasets （搜索 stocks / finance / OHLCV） | 各数据集许可不同，使用前核对 README 与许可。注意：部分数据集无明确许可，不可直接商用。 |
 | 6.12 | NASDAQ TotalView-ITCH（原始订单流） | NASDAQ 原始订单消息（二进制），所有订单提交、取消与成交 | https://www.nasdaq.com/solutions/nordic-historical-data （历史数据产品页） | 商业订阅，不免费。LOBSTER 的上游数据源；除非需要原始消息，否则用 LOBSTER 即可。 |
+| 6.13 | AI K-Stock Data（aikstockdata） | 韩国上市公司数据：KOSPI、KOSDAQ、KONEX 股票的 T+1 结算收盘价、个股完整日线历史、带接收时间的 DART 公告、季度及暂定业绩、公告后价格路径（市场调整，+1/+5 个交易日） | https://aikstockdata.com | 免费（数据：署名非商业使用；服务器代码：MIT）。无需注册或 API key。无实时行情，仅结算收盘价。同时提供无需密钥的远程 MCP 服务器（12 个只读工具）。 |
 
 > 数据质量提醒：免费 OHLCV（Yahoo / Kaggle）常有复权错误、异常值与缺失值，做研究前先做清洗与交叉验证；因子研究优先用 French 图书馆与 WRDS，微观结构优先用 LOBSTER。
 
