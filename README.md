@@ -264,6 +264,7 @@ This is a curated list of ~237 resources for quantitative finance and econophysi
 | pandas-datareader | Python | Adapters for FRED, Stooq, Fama-French, and other data sources | https://github.com/pydata/pandas-datareader |
 | alphalens | Python | Factor research: factor returns, IC, grouped backtests (used with zipline) | https://github.com/quantopian/alphalens |
 | quantstats | Python | Backtest reports: return curves, statistics, and charts in one click | https://github.com/ranaroussi/quantstats |
+| finhot-mcp | JavaScript | Bilingual (EN/ZH) financial news API and remote MCP server for AI agents — latest briefings, hot topics, topic search, and daily/weekly/monthly digests, free with no API key | https://github.com/wangdada8208/finhot-mcp |
 
 > Tip: when choosing a tool, check three things first — the date of the latest commit, whether it has documentation, and whether it has tests. A high star count does not mean it is production-ready; backtrader and zipline are the proof.
 

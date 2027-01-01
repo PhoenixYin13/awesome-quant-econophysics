@@ -264,6 +264,7 @@
 | pandas-datareader | Python | FRED、Stooq、Fama-French 等数据源的适配器 | https://github.com/pydata/pandas-datareader |
 | alphalens | Python | 因子研究：因子收益、IC、分组回测（配合 zipline） | https://github.com/quantopian/alphalens |
 | quantstats | Python | 回测报告：收益曲线、统计指标、图表一键生成 | https://github.com/ranaroussi/quantstats |
+| finhot-mcp | JavaScript | 中英双语金融资讯 API 与远程 MCP 服务：最新快讯、热门议题、主题检索、日报 / 周报 / 月报，免费且免密钥 | https://github.com/wangdada8208/finhot-mcp |
 
 > 提示：工具选型先看三点——最近一次提交时间、有没有文档、有没有测试。星数高不代表适合生产，backtrader 与 zipline 的例子就是明证。
 
